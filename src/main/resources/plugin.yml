@@ -1,0 +1,12 @@
+name: BossDuel
+version: 1.0.0
+main: me.duelboss.DuelPlugin
+api-version: '1.21'
+description: 1v1 boss düello plugini
+commands:
+  duel:
+    description: Düello isteği gönder / kabul et
+    usage: /duel <oyuncu|onay|red>
+  boss:
+    description: Boss görünümünü (skin) değiştir
+    usage: /boss

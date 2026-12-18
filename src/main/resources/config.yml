@@ -1,0 +1,8 @@
+# Boss canı
+boss-hp: 100
+# Her oyuncunun skill kullanma süresi (saniye)
+turn-seconds: 15
+# Skill kategorisi seçme süresi (saniye)
+select-seconds: 30
+# Düello isteğinin geçerlilik süresi (saniye)
+request-seconds: 30
