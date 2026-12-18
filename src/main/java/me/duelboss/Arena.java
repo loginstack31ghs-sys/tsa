@@ -83,8 +83,8 @@ final class Arena {
                 set(ox + sx, FY + 7, sz, Material.SEA_LANTERN);
             }
         }
-        room(-10);
-        room(7);
+        buildRoom(-10);
+        buildRoom(7);
         Rotatable skull = (Rotatable) Material.SKELETON_SKULL.createBlockData();
         for (int i = 0; i < 2; i++) {
             for (int[] s : skullSpots(i)) {
@@ -95,7 +95,7 @@ final class Arena {
     }
 
     /** zi: odanın iç alanının ilk z bloğu (3 blok derinlik). */
-    private void room(int zi) {
+    private void buildRoom(int zi) {
         for (int x = ox - 2; x <= ox + 2; x++) {
             for (int z = zi - 1; z <= zi + 3; z++) {
                 for (int y = FY + 1; y <= FY + 4; y++) {
